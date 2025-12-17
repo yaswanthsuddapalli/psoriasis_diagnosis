@@ -1,0 +1,64 @@
+# =========================
+# Virtual Environments (modules)
+# =========================
+venv/
+env/
+.venv/
+.ENV/
+ENV/
+virtualenv/
+pip-wheel-metadata/
+
+# =========================
+# Python cache & compiled files
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Installed packages (rare cases)
+# =========================
+site-packages/
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# OS & Editor files
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# =========================
+# Test & coverage
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# =========================
+# Mypy / Type checking
+# =========================
+.mypy_cache/
+.pyre/
